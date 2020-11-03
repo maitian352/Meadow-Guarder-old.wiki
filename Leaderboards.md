@@ -1,15 +1,16 @@
 
 ## XP
 ```
-1. sp                  Level 17 1799 XP
-2. Suvanth             Level 8 3350 XP
+1. sp                  Level 51 270603150311 XP
+2. Suvanth             Level 25 54 XP
 ```
 ## Red Fish
 ```
-1. sp                  53 Red Fish
-2. Suvanth             17 Red Fish
+1. Suvanth             17 Red Fish
+2. sp                  6 Red Fish
 ```
 ## XP Gem
 ```
-1. sp                  12 XP Gem
+1. sp                  120 XP Gem
+2. Suvanth             22 XP Gem
 ```
