@@ -3,7 +3,7 @@
 ```
 1. sp
 Level 52 1266069693947 XP
-2. Suvanth (Exploited)
+2. Suvanth (Unknown method)
 Level 52 4063855639 XP
 3. the-real-tianmu
 Level 51 146289698077 XP
