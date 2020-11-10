@@ -2,9 +2,9 @@
 ## XP
 ```
 1. sp
-Level 52 4017462032603 XP
+Level 52 11237114533603 XP
 2. Suvanth (Exploited)
-Level 52 825217662699 XP
+Level 52 3547667385767 XP
 3. the-real-tianmu
 Level 51 147040308667 XP
 4. Tianmu123
@@ -49,7 +49,7 @@ Level 0 40 XP
 ## XP Gems
 ```
 1. sp
-145 XP gems
+155 XP gems
 2. Suvanth (Exploited)
 123 XP gems
 3. the-real-tianmu
