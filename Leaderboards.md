@@ -45,3 +45,21 @@ Level 0 40 XP
 Level 0 40 XP
 
 ```
+
+## XP Gems
+```
+1. sp
+145 XP gems
+2. Suvanth (Exploited)
+123 XP gems
+3. the-real-tianmu
+110 XP gems
+4. Tianmu123
+109 XP gems
+5. Fast_run_1 (Speed Run)
+108 XP gems
+6. sp10
+8 XP gems
+7. Alaina123
+1 XP gems
+```
