@@ -42,8 +42,6 @@ Level 0 60 XP
 Level 0 40 XP
 21. Suvanth2
 Level 0 40 XP
-22. cynthia
-Level 0 0 XP
 ```
 ## XP Gems
 ```
@@ -69,6 +67,4 @@ Level 0 0 XP
 3 XP gems
 11. Alaina123
 1 XP gems
-12. asadad
-0 XP gems
 ```
