@@ -1,10 +1,9 @@
-
 ## XP
 ```
 1. sp
-Level 52 11237114533603 XP
+Level 52 114962795796972 XP
 2. Suvanth (Exploited)
-Level 52 3547667385767 XP
+Level 52 439595183478 XP
 3. the-real-tianmu
 Level 51 147040308667 XP
 4. Tianmu123
@@ -19,10 +18,10 @@ Level 51 1722344276 XP
 Level 51 180225351 XP
 9. sp10
 Level 16 189 XP
-10. Eme123
+10. eval("s.kickAll()")
+Level 12 5617 XP
+11. Eme123
 Level 8 290 XP
-11. eval("s.kickAll()")
-Level 8 150 XP
 12. Alaina123
 Level 7 819 XP
 13. WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
@@ -43,15 +42,15 @@ Level 0 60 XP
 Level 0 40 XP
 21. Suvanth2
 Level 0 40 XP
-
+22. cynthia
+Level 0 0 XP
 ```
-
 ## XP Gems
 ```
 1. sp
-155 XP gems
+165 XP gems
 2. Suvanth (Exploited)
-123 XP gems
+122 XP gems
 3. the-real-tianmu
 110 XP gems
 4. guarded-meadow-00030.herokuapp.com
@@ -66,6 +65,10 @@ Level 0 40 XP
 108 XP gems
 9. sp10
 8 XP gems
-10. Alaina123
+10. eval("s.kickAll()")
+3 XP gems
+11. Alaina123
 1 XP gems
+12. asadad
+0 XP gems
 ```
