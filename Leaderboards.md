@@ -1,31 +1,31 @@
 ## XP
 ```
 1. sp
-Level 53 552737882752 XP
+Level 53 633T XP
 2. Suvanth (Exploited)
-Level 52 442018233084401 XP
+Level 52 442T XP
 3. the-real-tianmu
-Level 52 11052625396 XP
+Level 52 11B XP
 4. Tianmu123
-Level 51 7353268896 XP
+Level 51 7B XP
 5. Fast_run_1 (Speed Run)
-Level 51 4624784833 XP
+Level 51 5B XP
 6. maitian
-Level 51 2511212461 XP
+Level 51 3B XP
 7. guarded-meadow-00030.herokuapp.com
-Level 51 1722344276 XP
+Level 51 2B XP
 8. speedrunSP (Speed Run)
-Level 51 180225351 XP
-9. sp10
+Level 51 180M XP
+9. WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+Level 16 7971 XP
+10. sp10
 Level 16 189 XP
-10. eval("s.kickAll()")
+11. eval("s.kickAll()")
 Level 13 1357 XP
-11. Eme123
+12. Eme123
 Level 8 290 XP
-12. Alaina123
+13. Alaina123
 Level 7 819 XP
-13. WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
-Level 6 2720 XP
 14. eme123
 Level 6 600 XP
 15. joe123
@@ -46,16 +46,16 @@ Level 0 40 XP
 ## XP Gems
 ```
 1. sp
-177 XP gems
+178 XP gems
 2. Suvanth (Exploited)
 115 XP gems
 3. the-real-tianmu
 114 XP gems
 4. guarded-meadow-00030.herokuapp.com
 110 XP gems
-5. maitian
+5. Tianmu123
 109 XP gems
-6. Tianmu123
+6. maitian
 109 XP gems
 7. speedrunSP (Speed Run)
 108 XP gems
@@ -63,8 +63,10 @@ Level 0 40 XP
 108 XP gems
 9. sp10
 8 XP gems
-10. eval("s.kickAll()")
+10. WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+7 XP gems
+11. eval("s.kickAll()")
 4 XP gems
-11. Alaina123
+12. Alaina123
 1 XP gems
 ```
