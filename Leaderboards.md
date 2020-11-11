@@ -8,10 +8,10 @@ Level 52 442T XP
 Level 52 11B XP
 4. Tianmu123
 Level 51 7B XP
-5. Fast_run_1 (Speed Run)
+5. maitian
 Level 51 5B XP
-6. maitian
-Level 51 3B XP
+6. Fast_run_1 (Speed Run)
+Level 51 5B XP
 7. guarded-meadow-00030.herokuapp.com
 Level 51 2B XP
 8. speedrunSP (Speed Run)
@@ -48,7 +48,7 @@ Level 0 40 XP
 1. sp
 178 XP gems
 2. Suvanth (Exploited)
-115 XP gems
+117 XP gems
 3. the-real-tianmu
 114 XP gems
 4. guarded-meadow-00030.herokuapp.com
