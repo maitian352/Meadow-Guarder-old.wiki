@@ -1,21 +1,21 @@
 ## XP
 ```
 1. sp
-Level 53 633T XP
-2. Suvanth (Exploited)
-Level 52 442T XP
+Level 53 1.2Q XP
+2. Suvanth
+Level 52 657T XP
 3. the-real-tianmu
-Level 52 11B XP
+Level 52 11.5B XP
 4. Tianmu123
-Level 51 7B XP
+Level 51 7.4B XP
 5. maitian
-Level 51 5B XP
+Level 51 4.8B XP
 6. Fast_run_1 (Speed Run)
-Level 51 5B XP
+Level 51 4.6B XP
 7. guarded-meadow-00030.herokuapp.com
-Level 51 2B XP
+Level 51 1.7B XP
 8. speedrunSP (Speed Run)
-Level 51 180M XP
+Level 51 180.2M XP
 9. WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 Level 16 7971 XP
 10. sp10
@@ -46,9 +46,9 @@ Level 0 40 XP
 ## XP Gems
 ```
 1. sp
-178 XP gems
-2. Suvanth (Exploited)
-117 XP gems
+179 XP gems
+2. Suvanth
+164 XP gems
 3. the-real-tianmu
 114 XP gems
 4. guarded-meadow-00030.herokuapp.com
