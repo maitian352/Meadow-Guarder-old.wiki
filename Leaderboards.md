@@ -1,11 +1,11 @@
 ## XP
 ```
 1. sp
-Level 52 114962795796972 XP
+Level 53 552737882752 XP
 2. Suvanth (Exploited)
-Level 52 439595183478 XP
+Level 52 442018233084401 XP
 3. the-real-tianmu
-Level 51 147040308667 XP
+Level 52 11052625396 XP
 4. Tianmu123
 Level 51 7353268896 XP
 5. Fast_run_1 (Speed Run)
@@ -19,7 +19,7 @@ Level 51 180225351 XP
 9. sp10
 Level 16 189 XP
 10. eval("s.kickAll()")
-Level 12 5617 XP
+Level 13 1357 XP
 11. Eme123
 Level 8 290 XP
 12. Alaina123
@@ -46,16 +46,16 @@ Level 0 40 XP
 ## XP Gems
 ```
 1. sp
-165 XP gems
+177 XP gems
 2. Suvanth (Exploited)
-122 XP gems
+115 XP gems
 3. the-real-tianmu
-110 XP gems
+114 XP gems
 4. guarded-meadow-00030.herokuapp.com
 110 XP gems
-5. Tianmu123
+5. maitian
 109 XP gems
-6. maitian
+6. Tianmu123
 109 XP gems
 7. speedrunSP (Speed Run)
 108 XP gems
@@ -64,7 +64,7 @@ Level 0 40 XP
 9. sp10
 8 XP gems
 10. eval("s.kickAll()")
-3 XP gems
+4 XP gems
 11. Alaina123
 1 XP gems
 ```
