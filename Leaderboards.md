@@ -1,9 +1,9 @@
 ## XP
 ```
 1. sp
-Level 53 1.2Q XP
+Level 53 2.6Q XP
 2. Suvanth
-Level 52 657T XP
+Level 53 37.5T XP
 3. the-real-tianmu
 Level 52 11.5B XP
 4. Tianmu123
@@ -46,9 +46,9 @@ Level 0 40 XP
 ## XP Gems
 ```
 1. sp
-179 XP gems
+185 XP gems
 2. Suvanth
-164 XP gems
+174 XP gems
 3. the-real-tianmu
 114 XP gems
 4. guarded-meadow-00030.herokuapp.com
