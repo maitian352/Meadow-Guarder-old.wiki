@@ -1,1 +1,2 @@
-No leaderboard yet! Nobody has any XP or XP Gems.
+1. Suvanth - Level 52
+116 XP Gems
