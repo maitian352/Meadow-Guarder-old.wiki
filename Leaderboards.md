@@ -1,6 +1,6 @@
 ## XP
 
-We have found out that the user `Suvanth` has been using cheats and getting tons of XP, and we think we fixed the problem.
+We have found out that the user `Suvanth` has been using cheats and getting tons of XP, and we think we fixed the problem. Sorry for everybody that was harmed, and if `Suvanth` is watching this, please don't use cheats unfairly anymore.
 ```
 1. sp
 Level 53 1.1T XP
