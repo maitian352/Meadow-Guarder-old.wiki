@@ -10,5 +10,12 @@ https://lh3.googleusercontent.com/-0aJ8N9hMRzk/X7ABSx3p1XI/AAAAAAAAAwk/mhp6hnO-r
 # Map River:
 https://lh3.googleusercontent.com/-oN6PKw6S8fE/X7ACjcagANI/AAAAAAAAAw4/dA5ZpxkOsz8i171zhoN_FDjw9nFsVQ7wgCK8BGAsYHg/s0/2020-11-14.png
 
+# Map Bridge:
+https://lh3.googleusercontent.com/-lpYdUG_jLUQ/X7AEDP5BkmI/AAAAAAAAAsg/JtiDTijHQ54bo0wB_JfTNfdjvfqLK3z7ACK8BGAsYHg/s0/2020-11-14.png
+
 # Upper Mine Deposit:
 https://lh3.googleusercontent.com/-LdeGDqWMR0M/X7AByv6Qd_I/AAAAAAAAAww/fLTOnNIUwF0xT4Cz0BO-ywyGQSJGXDkHgCK8BGAsYHg/s0/2020-11-14.png
+
+# Lilypad Path Part 1:
+https://lh3.googleusercontent.com/-VsjLd4_RnQg/X7AEGv8MDZI/AAAAAAAAAxE/T_cEnHqlWLcpbO2AmmCW36XuwrvqepdcgCK8BGAsYHg/s0/2020-11-14.png
+
