@@ -1,0 +1,14 @@
+# Lower Deadlands:
+https://lh3.googleusercontent.com/-YYb1CTuXCjg/X7AAXRpqYsI/AAAAAAAAAwU/_5W5SL7YuPgnNUAPII47lqMUyDPNTiNdACK8BGAsYHg/s0/2020-11-14.png
+
+# Outskirts:
+https://lh3.googleusercontent.com/-4nHyDa7eV7w/X7AAqC1UUYI/AAAAAAAAAwc/Qc6HeQZQHlgvMP3eb3Y66sRM9WfmGqNEwCK8BGAsYHg/s0/2020-11-14.png
+
+# Map Forest:
+https://lh3.googleusercontent.com/-0aJ8N9hMRzk/X7ABSx3p1XI/AAAAAAAAAwk/mhp6hnO-rIAVUEXyYWgBeSumeGXeAUvVQCK8BGAsYHg/s0/2020-11-14.png
+
+# Map River:
+https://lh3.googleusercontent.com/-oN6PKw6S8fE/X7ACjcagANI/AAAAAAAAAw4/dA5ZpxkOsz8i171zhoN_FDjw9nFsVQ7wgCK8BGAsYHg/s0/2020-11-14.png
+
+# Upper Mine Deposit:
+https://lh3.googleusercontent.com/-LdeGDqWMR0M/X7AByv6Qd_I/AAAAAAAAAww/fLTOnNIUwF0xT4Cz0BO-ywyGQSJGXDkHgCK8BGAsYHg/s0/2020-11-14.png
