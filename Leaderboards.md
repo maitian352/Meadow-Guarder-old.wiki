@@ -19,7 +19,7 @@ Level 0 10 XP
 ```
 ## XP Gems
 ```
-1. sp
+1. sp [Technically used hacks, but since its the game creator, perfectly okay and valid :) ]
 1184 XP gems
 2. Suvanth
 129 XP gems
