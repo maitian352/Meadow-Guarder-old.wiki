@@ -1,6 +1,6 @@
 ## XP
 ```
-1. sp
+1. sp [Technically used hacks, but since its the game creator, perfectly okay and valid :) ]
 Level 53 9.456421746670296e+40Q XP
 2. Suvanth
 Level 52 16.4T XP
