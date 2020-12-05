@@ -1,3 +1,6 @@
+# THESE MAPS HAVE BEEN DEPRECATED AND IS NOT IN NEW USE!
+
+
 # Lower Deadlands:
 https://lh3.googleusercontent.com/-YYb1CTuXCjg/X7AAXRpqYsI/AAAAAAAAAwU/_5W5SL7YuPgnNUAPII47lqMUyDPNTiNdACK8BGAsYHg/s0/2020-11-14.png
 
