@@ -6,7 +6,7 @@ https://lh3.googleusercontent.com/-Zad_UvJujFc/X80PtUKkzwI/AAAAAAAABOM/A0930iLI2
 
 
 
-# THESE MAPS HAVE BEEN DEPRECATED AND IS NOT IN NEW USE!
+# THESE MAPS ARE OBSELETE!
 
 
 # Lower Deadlands:
