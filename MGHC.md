@@ -204,7 +204,7 @@ freeCam.onclick = function(){
 };
 
 var getDistance = function(pt1,pt2){
-    return (pt1.x - pt2.x)*(pt1.x - pt2.x) + (pt1.y - pt2.y)*(pt1.y - pt2.y);
+    return (pt1.x - pt2.x)**2 + (pt1.y - pt2.y)**2;
 };
 
 MGHC = function(){
