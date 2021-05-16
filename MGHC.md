@@ -236,6 +236,14 @@ MGHC = function(){
                 ctx1.strokeStyle = '#0000ff';
                 ctx1.lineWidth = 6;
             }
+            if(Monster.list[i].monsterType === 'redBird'){
+                ctx1.strokeStyle = '#ff0000';
+                ctx1.lineWidth = 10;
+            }
+            if(Monster.list[i].monsterType === 'greenLizard'){
+                ctx1.strokeStyle = '#55ff00';
+                ctx1.lineWidth = 6;
+            }
             ctx1.beginPath();
             ctx1.moveTo(Player.list[selfId].x,Player.list[selfId].y);
             ctx1.lineTo(Monster.list[i].x,Monster.list[i].y);
@@ -364,16 +372,16 @@ MGHC1 = function(){
         talking = true;
         socket.emit('keyPress',{inputId:'releaseAll'});
         if(keys['w']){
-            freeCamY += 15;
+            freeCamY += 25;
         }
         if(keys['s']){
-            freeCamY -= 15;
+            freeCamY -= 25;
         }
         if(keys['a']){
-            freeCamX += 15;
+            freeCamX += 25;
         }
         if(keys['d']){
-            freeCamX -= 15;
+            freeCamX -= 25;
         }
         cameraX = freeCamX;
         cameraY = freeCamY;
