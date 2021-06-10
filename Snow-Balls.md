@@ -26,6 +26,8 @@ Debuffs Inflicted: Frostburn for 2 seconds
 
 Move Speed: 10 px/s
 
+XP Gained Multiplier: 5
+
 ## Drops
 
 Wooden Armor: 0.1
