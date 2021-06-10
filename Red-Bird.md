@@ -22,7 +22,7 @@ Crit Chance: 0
 
 Damage Reduction: 0
 
-Debuffs Inflicted: Burning for 1.5 sec
+Debuffs Inflicted: Burning for 1.5 seconds
 
 Move Speed: 5 px/s
 
