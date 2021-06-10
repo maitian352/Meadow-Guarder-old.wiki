@@ -40,6 +40,10 @@ Golden Armor: 0.005
 
 Ruby Armor: 0.001
 
+## Attack Pattern
+
+Snow Balls walk to you and shoot a spray of spinning projectiles.
+
 ## Other
 
 Ball Monsters shoot a spray of projectiles, which can be hard to dodge.
