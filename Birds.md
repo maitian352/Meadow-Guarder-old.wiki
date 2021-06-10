@@ -26,6 +26,8 @@ Debuffs Inflicted: None
 
 Move Speed: 5 px/s
 
+XP Gained Multiplier: 1
+
 ## Drops
 
 Simple Wooden Weapon: 0.1
