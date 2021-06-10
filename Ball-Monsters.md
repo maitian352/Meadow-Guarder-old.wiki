@@ -22,6 +22,8 @@ Crit Chance: 0
 
 Damage Reduction: 0
 
+Debuffs Inflicted: None
+
 Move Speed: 5 px/s
 
 ## Drops
@@ -39,3 +41,5 @@ Ruby Armor: 0.001
 ## Other
 
 Ball Monsters shoot a spray of projectiles, which can be hard to dodge.
+
+In Expert mode, Ball Monsters gain a massive speed boost when shooting projectiles.
