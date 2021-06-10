@@ -1,6 +1,6 @@
 # Birds
 
-_Not to be confused with Red Bird, a boss._
+_Not to be confused with [Red Bird](https://github.com/maitian352/Meadow-Guarder/wiki/Red-Bird), a boss._
 
 ## Location
 
