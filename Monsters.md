@@ -10,7 +10,7 @@ There are many different types of monsters in Meadow Guarder. Here is a list of 
 
 [Snow Balls](https://github.com/maitian352/Meadow-Guarder/wiki/Snow-Balls)
 
-Cherry Bombs
+[Cherry Bombs](https://github.com/maitian352/Meadow-Guarder/wiki/Cherry-Bombs)
 
 Lizards
 
