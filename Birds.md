@@ -50,6 +50,10 @@ Advanced Golden Weapon: 0.0005
 
 Advanced Ruby Weapon: 0.0001
 
+## Attack Pattern
+
+Birds will walk to you and shoot four ninja stars a second apart and shoot a burst of five ninja stars.
+
 ## Other
 
 Birds can be found green or blue. Their variants have the same stats and drops.
