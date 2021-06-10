@@ -40,4 +40,4 @@ Cherry Bombs gain infinity damage when they blow up.
 
 In Expert mode, Cherry Bombs gain a massive speed boost capable of outrunning base players. This makes them very dangerous in early game.
 
-Cherry Bombs can be spawned on any map using a Kiol Bomb.
+Cherry Bombs can be spawned on any map using a [Kiol Bomb](https://github.com/maitian352/Meadow-Guarder/wiki/Kiol-Bombs).
