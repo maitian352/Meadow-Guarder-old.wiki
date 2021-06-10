@@ -4,7 +4,7 @@ _Not to be confused with Ball Monster._
 
 ## Location
 
-Snow Ball can be found commonly in Lilypad Pathway Part 1.
+Snow Balls can be found commonly in Lilypad Pathway Part 1.
 
 ## AI
 
@@ -22,7 +22,7 @@ Crit Chance: 0
 
 Damage Reduction: 0
 
-Debuffs Inflicted: Frostburn for 2 seconds.
+Debuffs Inflicted: Frostburn for 2 seconds
 
 Move Speed: 10 px/s
 
@@ -50,6 +50,6 @@ Advanced Ruby Weapon: 0.0001
 
 ## Other
 
-Snow Balls shoot a array of projectiles, which can be hard to dodge.
+Snow Balls shoot a spray of projectiles, which can be hard to dodge.
 
 In Expert mode, Snow Balls gain a massive speed boost when shooting projectiles.
