@@ -30,6 +30,10 @@ XP Gained Multiplier: 2
 
 Coin Ring: 0.01
 
+## Attack Pattern
+
+Cherry Bombs will run to you and try to blow up.
+
 ## Other
 
 Cherry Bombs gain infinity damage when they blow up.
