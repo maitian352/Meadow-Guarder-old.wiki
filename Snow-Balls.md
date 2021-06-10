@@ -42,8 +42,10 @@ Ruby Armor: 0.001
 
 Candy Cane: 0.1 _(December only)_
 
-## Other
+## Attack Pattern
 
-Snow Balls shoot a spray of projectiles, which can be hard to dodge.
+Snow Balls walk to you and shoot a spray of spinning projectiles.
+
+## Other
 
 In Expert mode, Snow Balls gain a massive speed boost when shooting projectiles.
