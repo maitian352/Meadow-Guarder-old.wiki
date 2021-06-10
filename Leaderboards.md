@@ -1,1 +1,0 @@
-The leaderboards are now implemented in Guarded Meadow.
