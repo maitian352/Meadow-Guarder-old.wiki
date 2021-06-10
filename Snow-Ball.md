@@ -28,25 +28,17 @@ Move Speed: 10 px/s
 
 ## Drops
 
-Simple Wooden Weapon: 0.1
+Wooden Armor: 0.1
 
-Simple Steel Weapon: 0.05
+Steel Armor: 0.05
 
-Simple Dark Steel Weapon: 0.01
+Dark Steel Armor: 0.01
 
-Simple Golden Weapon: 0.005
+Golden Armor: 0.005
 
-Simple Ruby Weapon: 0.001
+Ruby Armor: 0.001
 
-Advanced Wooden Weapon: 0.01
-
-Advanced Steel Weapon: 0.005
-
-Advanced Dark Steel Weapon: 0.001
-
-Advanced Golden Weapon: 0.0005
-
-Advanced Ruby Weapon: 0.0001
+Candy Cane: 0.1 _(December only)_
 
 ## Other
 
