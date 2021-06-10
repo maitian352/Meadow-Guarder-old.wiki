@@ -26,6 +26,8 @@ Debuffs Inflicted: None
 
 Move Speed: 5 px/s
 
+XP Gained Multiplier: 2
+
 ## Drops
 
 Wooden Armor: 0.1
