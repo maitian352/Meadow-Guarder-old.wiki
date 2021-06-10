@@ -1,0 +1,41 @@
+# Ball Monsters
+
+_Not to be confused with Snow Ball_
+
+## Location
+
+Ball Monsters can be commonly found in The Forest and The Docks.
+
+## AI
+
+Ball Monsters use the Ball AI.
+
+## Stats
+
+Health: 50 / **100**
+
+Damage: 5 / **10**
+
+Defense: 0
+
+Crit Chance: 0
+
+Damage Reduction: 0
+
+Move Speed: 5 px/s
+
+## Drops
+
+Wooden Armor: 0.1
+
+Steel Armor: 0.05
+
+Dark Steel Armor: 0.01
+
+Golden Armor: 0.005
+
+Ruby Armor: 0.001
+
+## Other
+
+Ball Monsters shoot a spray of projectiles, which can be hard to dodge.
