@@ -26,6 +26,8 @@ Debuffs Inflicted: Burning for 1.5 sec
 
 Move Speed: 5 px/s
 
+XP Gained Multiplier: 25
+
 ## Drops
 
 Fire Crystal: 1
