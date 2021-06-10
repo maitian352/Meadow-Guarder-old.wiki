@@ -12,7 +12,7 @@ There are many different types of monsters in Meadow Guarder. Here is a list of 
 
 [Cherry Bombs](https://github.com/maitian352/Meadow-Guarder/wiki/Cherry-Bombs)
 
-Lizards
+[Green Lizards](https://github.com/maitian352/Meadow-Guarder/wiki/Green-Lizards)
 
 Ghosts
 
@@ -24,7 +24,7 @@ Lightning Rammer
 
 ## Bosses
 
-Red Bird
+[Red Bird](https://github.com/maitian352/Meadow-Guarder/wiki/Red-Bird)
 
 Lightning Lizard
 
