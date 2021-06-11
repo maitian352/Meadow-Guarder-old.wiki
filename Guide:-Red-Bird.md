@@ -18,3 +18,4 @@ It is recommended to have a Simple Golden Staff or Advanced Steel Staff or bette
 
 ## The Fight
 
+In Classic mode, 
