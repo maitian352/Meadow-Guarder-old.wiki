@@ -1,6 +1,6 @@
 # Birds
 
-_Not to be confused with [Red Bird](https://github.com/maitian352/Meadow-Guarder/wiki/Red-Bird), a boss._
+_Not to be confused with [Red Bird](https://github.com/maitian352/Meadow-Guarder/wiki/Red-Bird), a boss, or [Sand Birds](https://github.com/maitian352/Meadow-Guarder/wiki/Sand-Birds), a different enemy._
 
 ## Location
 
