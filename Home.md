@@ -14,4 +14,10 @@ Looting
 
 Customizing your character
 
-You can also get the official [MGHC](https://github.com/maitian352/Meadow-Guarder/wiki/MGHC).
+You can also get the official [MGHC](https://github.com/maitian352/Meadow-Guarder/wiki/MGHC). There are also many helpful guides.
+
+## List of guides
+
+[Guide: Game Progression](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Game-Progression)
+
+[Guide: Red Bird](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Red-Bird)
