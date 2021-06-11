@@ -1,6 +1,6 @@
 # Red Bird
 
-_Not to be confused with [Birds](https://github.com/maitian352/Meadow-Guarder/wiki/Birds)._
+_Not to be confused with [Birds](https://github.com/maitian352/Meadow-Guarder/wiki/Birds), an enemy, or [Sand Birds](https://github.com/maitian352/Meadow-Guarder/wiki/Sand-Birds), a different enemy._
 
 ## Location
 
