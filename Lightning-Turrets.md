@@ -1,10 +1,10 @@
-# Lightning Turret
+# Lightning Turrets
 
 _Not to be confused with [Lightning Lizard](https://github.com/maitian352/Meadow-Guarder/wiki/Lightning-Lizard), a boss, or [Lightning Rammer](https://github.com/maitian352/Meadow-Guarder/wiki/Lightning-Rammer), a different enemy._
 
 ## Location
 
-Lightning Turret can be found commonly in Lilypad Temple Room 1.
+Lightning Turrets can be found commonly in Lilypad Temple Room 1.
 
 ## AI
 
