@@ -18,9 +18,9 @@ There are many different types of monsters in Meadow Guarder. Here is a list of 
 
 [Lost Spirits](https://github.com/maitian352/Meadow-Guarder/wiki/Lost-Spirits)
 
-Lightning Turret
+[Lightning Turrets](https://github.com/maitian352/Meadow-Guarder/wiki/Lightning-Turrets)
 
-Lightning Rammer
+[Lightning Rammers](https://github.com/maitian352/Meadow-Guarder/wiki/Lightning-Rammers)
 
 [Sand Birds](https://github.com/maitian352/Meadow-Guarder/wiki/Sand-Birds)
 
