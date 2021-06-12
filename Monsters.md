@@ -22,6 +22,8 @@ Lightning Turret
 
 Lightning Rammer
 
+[Sand Birds](https://github.com/maitian352/Meadow-Guarder/wiki/Sand-Birds)
+
 ## Bosses
 
 [Red Bird](https://github.com/maitian352/Meadow-Guarder/wiki/Red-Bird)
