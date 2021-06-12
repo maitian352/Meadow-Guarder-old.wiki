@@ -28,10 +28,10 @@ Lightning Rammer
 
 [Red Bird](https://github.com/maitian352/Meadow-Guarder/wiki/Red-Bird)
 
-Lightning Lizard
+[Lightning Lizard](https://github.com/maitian352/Meadow-Guarder/wiki/Lightning-Lizard)
 
-Possessed Spirit
+[Possessed Spirit](https://github.com/maitian352/Meadow-Guarder/wiki/Possessed-Spirit)
 
-Plantera
+[Plantera](https://github.com/maitian352/Meadow-Guarder/wiki/Plantera)
 
-Thorn
+[Thorn](https://github.com/maitian352/Meadow-Guarder/wiki/Thorn)
