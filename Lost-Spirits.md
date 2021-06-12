@@ -1,5 +1,7 @@
 # Lost Spirits
 
+_Not to be confused with [Possessed Spirit](https://github.com/maitian352/Meadow-Guarder/wiki/Possessed-Spirit), a boss._
+
 ## Location
 
 Lost Spirits can be found very rarely in The Weeping Forest, or very commonly in The Graveyard.
