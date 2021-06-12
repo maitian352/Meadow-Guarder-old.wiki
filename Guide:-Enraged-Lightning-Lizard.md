@@ -28,4 +28,4 @@ It is recommended to have a Simple Golden Staff or Advanced Steel Staff or bette
 
 ## The Fight
 
-The Fight is basically just a Lightning Lizard fight. Try to just keep running diagonally and don't get stuck.
+The fight is basically just a Lightning Lizard fight. Try to just keep running diagonally and don't get stuck.
