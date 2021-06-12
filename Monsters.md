@@ -14,7 +14,7 @@ There are many different types of monsters in Meadow Guarder. Here is a list of 
 
 [Green Lizards](https://github.com/maitian352/Meadow-Guarder/wiki/Green-Lizards)
 
-Ghosts
+[Ghosts](https://github.com/maitian352/Meadow-Guarder/wiki/Ghosts)
 
 Lost Spirits
 
