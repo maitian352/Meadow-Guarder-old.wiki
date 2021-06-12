@@ -27,3 +27,7 @@ You can also get the official [MGHC](https://github.com/maitian352/Meadow-Guarde
 [Guide: Lightning Lizard](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Lightning-Lizard)
 
 [Guide: Enraged Lightning Lizard](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Enraged-Lightning-Lizard)
+
+[Guide: Possessed Spirit](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Possessed-Spirit)
+
+[Guide: Enemy Farming](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Enemy-Farming)
