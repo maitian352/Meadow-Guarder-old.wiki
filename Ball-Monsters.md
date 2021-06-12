@@ -42,7 +42,7 @@ Ruby Armor: 0.001
 
 ## Attack Pattern
 
-Snow Balls walk to you and shoot a spray of spinning projectiles.
+Ball Monsters walk to you and shoot a spray of spinning projectiles.
 
 ## Other
 
