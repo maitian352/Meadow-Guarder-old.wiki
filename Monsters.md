@@ -16,7 +16,7 @@ There are many different types of monsters in Meadow Guarder. Here is a list of 
 
 [Ghosts](https://github.com/maitian352/Meadow-Guarder/wiki/Ghosts)
 
-Lost Spirits
+[Lost Spirits](https://github.com/maitian352/Meadow-Guarder/wiki/Lost-Spirits)
 
 Lightning Turret
 
