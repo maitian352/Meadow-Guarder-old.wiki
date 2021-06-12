@@ -1,6 +1,6 @@
 # Ball Monsters
 
-_Not to be confused with [Snow BallS](https://github.com/maitian352/Meadow-Guarder/wiki/Snow-BallS)._
+_Not to be confused with [Snow Balls](https://github.com/maitian352/Meadow-Guarder/wiki/Snow-Balls)._
 
 ## Location
 
