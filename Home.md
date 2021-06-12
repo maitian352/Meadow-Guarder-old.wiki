@@ -20,4 +20,10 @@ You can also get the official [MGHC](https://github.com/maitian352/Meadow-Guarde
 
 [Guide: Game Progression](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Game-Progression)
 
+[Guide: Stoneskipping](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Stoneskipping)
+
 [Guide: Red Bird](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Red-Bird)
+
+[Guide: Lightning Lizard](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Lightning-Lizard)
+
+[Guide: Enraged Lightning Lizard](https://github.com/maitian352/Meadow-Guarder/wiki/Guide%3A-Enraged-Lightning-Lizard)
