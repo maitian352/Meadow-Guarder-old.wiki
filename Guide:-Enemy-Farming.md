@@ -24,6 +24,10 @@ Like Fire Crystal, but time to kill an enemy doesn't depend on distance to enemy
 
 Shoots homing souls like Fire Crystal.
 
+### Tridents
+
+Tridents can shoot multiple homing projectiles.
+
 ## Farming for items
 
 Some maps are good for farming certain items.
