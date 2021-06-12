@@ -1,6 +1,6 @@
 # Guide: Possessed Spirit
 
-Possessed Spirit will usually be the third boss you fight. It is required to progress, as you cannot summon Plantera without defeating it. Possessed Spirit
+Possessed Spirit will usually be the third boss you fight. It is required to progress, as you cannot summon Plantera without defeating it. Possessed Spirit is a very hard boss the first time you fight it.
 
 ## Recommended Equipment
 
