@@ -6,7 +6,7 @@ Meadow Guarder is a free to play web game. There are many aspects of Meadow Guar
 
 Exploring Maps
 
-Doing Quests
+[Doing Quests](https://github.com/maitian352/Meadow-Guarder/wiki/Quests)
 
 Boss Fights
 
