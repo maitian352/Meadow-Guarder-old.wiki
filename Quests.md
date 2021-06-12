@@ -4,12 +4,12 @@ There are many quests in Meadow Guarder. These quests are sorted by the recommen
 
 ## Quests
 
-Missing Person
+[Quest: Missing Person](https://github.com/maitian352/Meadow-Guarder/wiki/Quest%3A-Missing-Person)
 
-Weird Tower
+[Quest: Weird Tower](https://github.com/maitian352/Meadow-Guarder/wiki/Quest%3A-Weird-Tower)
 
-Clear River
+[Quest: Clear River](https://github.com/maitian352/Meadow-Guarder/wiki/Quest%3A-Clear-River)
 
-Clear Tower
+[Quest: Clear Tower](https://github.com/maitian352/Meadow-Guarder/wiki/Quest%3A-Clear-Tower)
 
-Lightning Lizard Boss
+[Quest: Lightning Lizard Boss](https://github.com/maitian352/Meadow-Guarder/wiki/Quest%3A-Lightning-Lizard-Boss)
