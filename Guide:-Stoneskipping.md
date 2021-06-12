@@ -8,6 +8,6 @@ Step 3: Obtain a Orange Fish.
 
 Step 4: Kill [Possessed Spirit](https://github.com/maitian352/Meadow-Guarder/wiki/Possessed-Spirit) and obtain Green Fish. Ecto Cannon is also great if you obtained it. If you are lucky enough, then you might get Book of Frost or even a 1% drop chance items!
 
-Step 5: Kill [Plantera](https://github.com/maitian352/Meadow-Guarder/wiki/Plantera.
+Step 5: Kill [Plantera](https://github.com/maitian352/Meadow-Guarder/wiki/Plantera).
 
 Step 6: Kill [Boss Rush](https://github.com/maitian352/Meadow-Guarder/wiki/Boss-Rush).
