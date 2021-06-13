@@ -1,6 +1,6 @@
 # Kiol Bombs
 
-A Kiol Bomb is where you intentionally or unintentionally kill your Kiol. It is possible to inflict debuffs on to your Kiol, which will quickly kill it. It is also possible without debuffs, but may take upwards of 4 minutes.
+A Kiol Bomb is where you intentionally or unintentionally kill your Kiol. It is not possible to inflict debuffs on to your Kiol. With 100% critical strike chance, you can kill your Kiol in 2 minutes, but it may take upwards of 4 minutes.
 
 A Kiol Bomb is an easter egg added into the game. After 100 seconds after killing your Kiol, these dialogue lines will play.
 
