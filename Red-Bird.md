@@ -26,7 +26,7 @@ Debuffs Inflicted: Burning for 1.5 seconds
 
 Move Speed: 5 px/s
 
-XP Gained Multiplier: 25
+XP Gained Multiplier: 50
 
 ## Drops
 
