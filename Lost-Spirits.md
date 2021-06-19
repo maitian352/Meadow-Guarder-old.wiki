@@ -26,7 +26,7 @@ Debuffs Inflicted: None
 
 Move Speed: 15 px/s
 
-XP Gained Multiplier: 15
+XP Gained Multiplier: 10
 
 ## Drops
 
