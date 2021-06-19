@@ -26,7 +26,7 @@ Debuffs Inflicted: Frostbite for 2 seconds
 
 Move Speed: 5 px/s
 
-XP Gained Multiplier: 50
+XP Gained Multiplier: 200
 
 ## Drops
 
