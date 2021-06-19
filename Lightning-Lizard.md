@@ -26,7 +26,7 @@ Debuffs Inflicted: Electrified for 1.5 seconds
 
 Move Speed: 20 px/s
 
-XP Gained Multiplier: 25
+XP Gained Multiplier: 100
 
 ## Drops
 
