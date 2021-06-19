@@ -26,7 +26,7 @@ Debuffs Inflicted: Frostburn for 2 seconds
 
 Move Speed: 10 px/s
 
-XP Gained Multiplier: 5
+XP Gained Multiplier: 3
 
 ## Drops
 
