@@ -32,8 +32,6 @@ Bronze Key: 0.1
 
 Silver Key: 0.05
 
-Golden Key: 0.01
-
 ## Attack Pattern
 
 Green Lizard shoot spit at you.
